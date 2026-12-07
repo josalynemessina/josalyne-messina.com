@@ -17,7 +17,7 @@ new ResizeObserver(resize).observe(hero);
 // edit this array: one entry per folder. alternates left/right automatically.
 // body can hold any html: images, links, sketches, process notes.
 const folders = [
-    { id: "008", name: "process", body: "<p>what gets me from start to finish.</p>" },
+    { id: "008", name: "process", url: "resume.html", body: "<p>what gets me from start to finish.</p>" },
     { id: "007", name: "resume & experience", body: "<p>yes, i have that too!</p>" },
     { id: "006", name: "personal projects", body: "<p>things that just don't fit in any other folder.</p>" },
     { id: "005", name: "web design", body: "<p>except it's mostly vibecoding & figma.</p>" },
@@ -31,7 +31,7 @@ const cabinet = document.getElementById("cabinet");
  
 // tell the css how many folders there are so it can split the screen evenly
 cabinet.style.setProperty("--n", folders.length);
- 
+
 folders.forEach((f, i) => {
     const el = document.createElement("div");
     el.className = "folder " + (i % 2 === 0 ? "left" : "right");
