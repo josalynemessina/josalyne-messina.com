@@ -18,7 +18,7 @@ new ResizeObserver(resize).observe(hero);
 // body can hold any html: images, links, sketches, process notes.
 const folders = [
     { id: "008", name: "process", body: "<p>what gets me from start to finish.</p>" },
-    { id: "007", name: "resume & experience", body: "<p>yes, i have that too!</p>" },
+    { id: "007", name: "resume & experience", body: "<p>yes, i have that too! <a href='resume.html'>click here</a> to see what i've been up to.</p>" },
     { id: "006", name: "personal projects", body: "<p>things that just don't fit in any other folder.</p>" },
     { id: "005", name: "web design", body: "<p>except it's mostly vibecoding & figma.</p>" },
     { id: "004", name: "branding", body: "<p>my bread & butter.</p>" },
