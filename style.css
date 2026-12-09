@@ -201,3 +201,47 @@ body {
     text-transform: uppercase;
 }
 .rbody p { margin: 0; }
+/* one piece = square image on the left, short text on the right */
+.piece {
+    display: grid;
+    grid-template-columns: minmax(0, 800px) minmax(12rem, 1fr);
+    gap: 1rem;
+    align-items: start;
+    padding: 1rem;
+    border-bottom: #0f0301 solid 1px;
+}
+
+.piece img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;      /* keeps the square even while it loads */
+    object-fit: cover;
+    background: #e9e3a8;      /* shows in the box until the image arrives */
+}
+
+/* the text stays in view while you scroll past a tall image */
+.piece-text {
+    position: sticky;
+    top: 1rem;
+    font-size: clamp(0.95rem, 0.9rem + 0.3vw, 1.15rem);
+    line-height: 1.4;
+}
+.piece-meta {
+    margin: 0 0 0.75rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+.piece-text h2 {
+    margin: 0 0 0.5rem;
+    font-size: inherit;
+    font-weight: 700;
+}
+.piece-text p { margin: 0; }
+.piece-text h2 + p { max-width: 40ch; }
+
+/* narrow screens: image on top, text under it */
+@media (max-width: 700px) {
+    .piece { grid-template-columns: 1fr; }
+    .piece-text { position: static; }
+}
