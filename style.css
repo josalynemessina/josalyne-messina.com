@@ -185,6 +185,17 @@ body {
   .float-zone { position: static; pointer-events: auto; }
   .float-link { animation: none; position: static; display: inline-block; margin: 0.5rem; }
 }
+.entry-head {
+    display: flex;
+    justify-content: space-between;   /* title left, date far right */
+    align-items: baseline;            /* keeps the text lines level */
+    flex-wrap: wrap;                  /* drops the date under the title on narrow screens */
+    gap: 0 1rem;
+}
+.dates {
+    white-space: nowrap;
+    font-style: italic;
+}
 /* each section: small uppercase label on the left, content on the right */
 .rsection {
     display: grid;
