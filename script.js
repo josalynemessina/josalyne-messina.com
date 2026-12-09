@@ -19,7 +19,7 @@ new ResizeObserver(resize).observe(hero);
 const folders = [
     { id: "001", name: "process", body: "<p>what gets me from start to finish.</p>" },
     { id: "002", name: "resume & experience", body: "<p>yes, i have that too! <a href='resume.html'>click here</a> to see what i've been up to.</p>" },
-    { id: "003", name: "personal projects", body: "<p>things that just don't fit in any other folder.</p>" },
+    { id: "003", name: "personal projects", body: "<p>things that just don't fit in any other folder. <a href='projects.html'>click here</a> to see my some of my personal work.</p>" },
     { id: "004", name: "web design", body: "<p>except it's mostly vibecoding & figma.</p>" },
     { id: "005", name: "branding", body: "<p>my bread & butter.</p>" },
     { id: "006", name: "socials", body: "<p>everything i do on the side.</p>" },
