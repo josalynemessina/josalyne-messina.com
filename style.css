@@ -125,7 +125,7 @@ body {
 .clip { overflow: hidden; min-height: 0; }
 .content { padding: 28px 32px 0; }
 .content h2 { font-size: 1rem; font-weight: 500; margin: 0 0 1rem; }
-.content p { margin: 0 0 1rem; max-width: 62ch; }
+.content p { margin: 0 0 1rem; max-width: 100ch; }
 /* bottom room so the next folder's tab never covers text */
 .content::after { content: ""; display: block; height: var(--tab-h); }
  
