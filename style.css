@@ -185,3 +185,19 @@ body {
   .float-zone { position: static; pointer-events: auto; }
   .float-link { animation: none; position: static; display: inline-block; margin: 0.5rem; }
 }
+/* each section: small uppercase label on the left, content on the right */
+.rsection {
+    display: grid;
+    grid-template-columns: minmax(8rem, 1fr) 3fr;
+    gap: 0.5rem 1rem;
+    padding: 1rem;
+    border-bottom: #0f0301 solid 1px;
+    align-items: baseline;
+}
+.rsection > h2 {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 200;
+    text-transform: uppercase;
+}
+.rbody p { margin: 0; }
