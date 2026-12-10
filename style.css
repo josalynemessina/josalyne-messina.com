@@ -120,7 +120,7 @@ body {
     grid-template-rows: 0fr;
     transition: grid-template-rows .45s ease;
 }
-.folder:hover .body,
+.folder:hover .body { grid-template-rows: 1fr; }
 .folder:has(:focus-visible) .body { grid-template-rows: 1fr; }
 .clip { overflow: hidden; min-height: 0; }
 .content { padding: 28px 32px 0; }
