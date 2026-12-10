@@ -265,19 +265,14 @@ body {
 }
 
 .about-photo {
-    grid-row: 1 / span 2;             /* image runs down both rows */
-    position: relative;
-    min-height: 28rem;
+    grid-row: 1 / span 2;
     margin: 0;
     border-right: #0f0301 solid 1px;
 }
 .about-photo img {
-    position: absolute;
-    inset: 0;
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;                /* fills the box, crops instead of stretching */
-    background: #e9e3a8;
+    height: auto;
 }
 
 .about-box { padding: 1rem; }
@@ -306,9 +301,6 @@ body {
     .about-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
     .about-photo {
         grid-row: auto;
-        min-height: 0;
-        aspect-ratio: 1 / 1;
         border-right: none;
         border-bottom: #0f0301 solid 1px;
     }
-}
