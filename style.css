@@ -259,7 +259,7 @@ body {
 .about-grid {
     display: grid;
     grid-template-columns: 5fr 6fr;
-    grid-template-rows: 1fr auto;     /* top box takes the extra height */
+    grid-template-rows: 3fr 2fr;
     border-top: #0f0301 solid 1px;
     border-bottom: #0f0301 solid 1px;
 }
